@@ -6,37 +6,52 @@
 <title>Dashboard Familie — Muse</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  :root{--bg:#0b1220;--card:#141e33;--card2:#1a2742;--text:#f2f6ff;--muted:#9db2d6;--blue:#4da3ff;--orange:#ff9f43;--green:#2ed573;--red:#ff6b81;--yellow:#ffe08a}
   html,body{height:100%}
-  body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;padding:18px;overflow:hidden}
-  .grid{display:grid;grid-template-columns:1.05fr 1.15fr 1fr;gap:16px;height:calc(100vh - 36px)}
-  .col{display:flex;flex-direction:column;gap:16px;min-height:0}
-  .card{background:var(--card);border:1px solid #22345c;border-radius:20px;padding:18px 20px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-  .card h2{font-size:clamp(18px,1.6vw,26px);margin-bottom:12px;display:flex;align-items:center;gap:10px}
-  .clock{font-size:clamp(48px,5.2vw,84px);font-weight:800;line-height:1}
-  .date{color:var(--muted);font-size:clamp(16px,1.4vw,22px);margin-top:6px;text-transform:capitalize}
-  .weather{display:flex;align-items:center;gap:14px}
-  .weather .t{font-size:clamp(28px,2.6vw,44px);font-weight:700}
-  .weather .d{color:var(--muted);font-size:clamp(14px,1.2vw,19px)}
-  .ev{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:12px}
-  .ev.now{background:var(--card2);outline:1px solid var(--blue)}
-  .ev.done{opacity:.45}
-  .ev .h{font-weight:800;color:var(--blue);min-width:64px;font-size:clamp(15px,1.3vw,20px)}
-  .ev .x{font-size:clamp(15px,1.3vw,20px)}
-  .ev .tag{margin-left:auto;font-size:12px;background:var(--orange);color:#1a1200;border-radius:999px;padding:2px 9px;font-weight:700;white-space:nowrap}
-  .row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #22345c;font-size:clamp(15px,1.3vw,20px)}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:#f4f8ff;overflow:hidden;
+    background:
+      radial-gradient(60vw 60vh at 85% -10%, rgba(64,156,255,.35), transparent 60%),
+      radial-gradient(50vw 50vh at -10% 110%, rgba(255,159,67,.22), transparent 60%),
+      radial-gradient(40vw 40vh at 50% 120%, rgba(46,213,115,.14), transparent 60%),
+      linear-gradient(135deg,#0a1a33 0%,#0d2447 45%,#0a1a33 100%);
+    padding:1.6vh 1.6vw;
+  }
+  .wrap{height:100%;display:flex;flex-direction:column;gap:1.4vh}
+  header{display:flex;align-items:center;gap:1.2vw}
+  .hello{font-size:clamp(18px,2.6vh,30px);font-weight:700}
+  .hello small{display:block;font-size:clamp(11px,1.5vh,16px);color:#a9c2e8;font-weight:500;text-transform:capitalize}
+  .spacer{flex:1}
+  .pill{display:flex;align-items:center;gap:.6vw;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:.7vh 1.1vw;backdrop-filter:blur(12px);font-size:clamp(13px,1.9vh,20px)}
+  .pill b{font-size:clamp(15px,2.2vh,24px)}
+  .clock{font-size:clamp(30px,5.4vh,58px);font-weight:800;letter-spacing:.5px;line-height:1}
+  .grid{flex:1;min-height:0;display:grid;grid-template-columns:1.08fr 1.18fr 1fr;gap:1.2vw}
+  .col{display:flex;flex-direction:column;gap:1.4vh;min-height:0}
+  .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:1.6vh 1.2vw;backdrop-filter:blur(16px);box-shadow:0 12px 34px rgba(0,0,0,.28);min-height:0;overflow:hidden}
+  .card h2{font-size:clamp(14px,2vh,21px);font-weight:700;display:flex;align-items:center;gap:.6vw;margin-bottom:1vh}
+  .ic{width:2.6vh;height:2.6vh;min-width:20px;min-height:20px;border-radius:50%;background:rgba(255,255,255,.14);display:inline-flex;align-items:center;justify-content:center;font-size:1.5vh}
+  .grow{flex:1}
+  .ev{display:flex;gap:.8vw;align-items:center;padding:.55vh .6vw;border-radius:12px;font-size:clamp(12px,1.8vh,18px)}
+  .ev.now{background:rgba(77,163,255,.22);outline:1px solid rgba(77,163,255,.55)}
+  .ev.done{opacity:.42}
+  .ev .h{font-weight:800;color:#7cc0ff;min-width:3.4vw}
+  .tag{margin-left:auto;font-size:clamp(9px,1.2vh,12px);background:#ffd166;color:#3a2a00;border-radius:999px;padding:.15vh .6vw;font-weight:800;white-space:nowrap}
+  .week div{display:flex;gap:.8vw;align-items:center;background:rgba(255,255,255,.07);border-radius:14px;padding:.8vh .8vw;margin-bottom:.7vh;font-size:clamp(12px,1.8vh,18px)}
+  .pf-top{display:flex;gap:1.2vw;align-items:center}
+  .donut{width:15vh;height:15vh;min-width:96px;min-height:96px;flex:none}
+  .pf-total{font-size:clamp(24px,4vh,42px);font-weight:800;line-height:1.05}
+  .muted{color:#a9c2e8}.small{font-size:clamp(10px,1.4vh,14px)}
+  .pos{color:#2ed573;font-weight:700}.neg{color:#ff7b8f;font-weight:700}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:.5vh 0;border-bottom:1px solid rgba(255,255,255,.09);font-size:clamp(12px,1.75vh,17px)}
   .row:last-child{border-bottom:none}
-  .badge{border-radius:999px;padding:3px 12px;font-weight:700;font-size:clamp(12px,1.05vw,16px)}
-  .ok{background:#123f2a;color:var(--green)} .wait{background:#4a2f10;color:var(--orange)} .check{background:#2a3350;color:var(--muted)}
-  .big{font-size:clamp(34px,3.4vw,56px);font-weight:800}
-  .pl-pos{color:var(--green);font-weight:700}.pl-neg{color:var(--red);font-weight:700}
-  .note{background:var(--yellow);color:#241a00;border-radius:6px;padding:14px 16px;font-size:clamp(16px,1.4vw,22px);font-weight:600;transform:rotate(-1deg)}
-  .week div{display:flex;gap:12px;padding:9px 10px;background:var(--card2);border-radius:12px;margin-bottom:9px;font-size:clamp(15px,1.3vw,20px)}
-  .week .ic{font-size:22px}
-  .muted{color:var(--muted)} .small{font-size:clamp(12px,1vw,15px)}
-  .muse{display:flex;gap:16px}
-  .robot{width:clamp(84px,7vw,120px);height:auto;animation:float 3.2s ease-in-out infinite;transform-origin:50% 80%}
-  @keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-9px) rotate(1.5deg)}}
+  .dot{width:1.1vh;height:1.1vh;min-width:8px;min-height:8px;border-radius:50%;display:inline-block;margin-right:.5vw}
+  .badge{border-radius:999px;padding:.25vh .8vw;font-weight:700;font-size:clamp(10px,1.4vh,14px)}
+  .ok{background:rgba(46,213,115,.18);color:#2ed573}.wait{background:rgba(255,159,67,.2);color:#ffb25e}.check{background:rgba(255,255,255,.12);color:#c7d7f2}
+  .luca{display:flex;gap:1vw;align-items:center}
+  .face{font-size:clamp(30px,4.6vh,48px)}
+  .note{background:linear-gradient(135deg,#ffe9a3,#ffd166);color:#3a2a00;border-radius:14px;padding:1vh 1vw;font-size:clamp(13px,1.9vh,19px);font-weight:700;margin-top:1vh}
+  .muse{display:flex;gap:1vw}
+  .robot{width:11vh;height:11vh;min-width:70px;min-height:70px;flex:none;animation:float 3.2s ease-in-out infinite;transform-origin:50% 80%}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1.5deg)}}
   .robot .arm-r{transform-origin:78px 62px;animation:wave 4.5s ease-in-out infinite}
   @keyframes wave{0%,72%,100%{transform:rotate(0deg)}78%{transform:rotate(-38deg)}84%{transform:rotate(-12deg)}90%{transform:rotate(-38deg)}96%{transform:rotate(-12deg)}}
   .robot .lid{transform-origin:50% 38px;animation:blink 4.8s infinite}
@@ -44,93 +59,104 @@
   .robot .scr{animation:flicker 2.6s infinite}
   @keyframes flicker{0%,100%{opacity:1}50%{opacity:.55}}
   .robot.jump{animation:jump .7s ease}
-  @keyframes jump{0%,100%{transform:translateY(0)}40%{transform:translateY(-16px) rotate(3deg)}}
-  .muse-note{background:var(--card2);border-radius:14px;padding:11px 14px;margin-bottom:10px;font-size:clamp(14px,1.25vw,19px)}
-  .muse-note .tm{color:var(--muted);font-size:12px;margin-bottom:3px}
-  .newdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--orange);margin-left:8px;animation:pulse 1.6s infinite}
+  @keyframes jump{0%,100%{transform:translateY(0)}40%{transform:translateY(-14px) rotate(3deg)}}
+  .muse-note{background:rgba(255,255,255,.09);border-radius:14px;padding:.8vh .9vw;margin-bottom:.7vh;font-size:clamp(11.5px,1.65vh,16.5px);line-height:1.3}
+  .muse-note .tm{color:#a9c2e8;font-size:clamp(9px,1.2vh,12px);margin-bottom:.2vh}
+  .newdot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff9f43;margin-left:.5vw;animation:pulse 1.6s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-  .luca{display:flex;gap:14px;align-items:center}
-  .luca .face{font-size:clamp(44px,4vw,64px)}
-  @media (max-width:1100px){.grid{grid-template-columns:1fr 1fr}body{overflow:auto}}
+  footer{display:flex;gap:1.2vw;align-items:center}
+  .fx{font-size:clamp(12px,1.8vh,18px)}
+  .fx b{color:#7cc0ff}
+  @media (max-width:1000px){.grid{grid-template-columns:1fr 1fr}body{overflow:auto}}
 </style>
 </head>
 <body>
-<div class="grid">
-  <div class="col">
-    <div class="card">
-      <div class="clock" id="clock">--:--</div>
-      <div class="date" id="date"></div>
-      <div class="weather" style="margin-top:14px"><div style="font-size:44px" id="wicon">🌡️</div><div><div class="t" id="wtemp">București</div><div class="d" id="wdesc">se încarcă vremea…</div></div></div>
-    </div>
-    <div class="card" style="flex:1">
-      <h2>📅 Programul de azi</h2>
-      <div id="today"></div>
-    </div>
-    <div class="card">
-      <h2>📈 Portofoliu TradeVille</h2>
-      <div class="big" id="pf-total">—</div>
-      <div id="pf-pl" class="small muted"></div>
-      <div id="pf-rows" style="margin-top:8px"></div>
-      <div class="small muted" id="pf-updated"></div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card" style="flex:1">
-      <h2>🧒 Săptămâna lui Luca</h2>
-      <div class="week">
-        <div><span class="ic">🏫</span><span><b>Școală</b> · L–V 08:00–11:50</span></div>
-        <div><span class="ic">🏊</span><span><b>Înot Dinamo</b> · L–V 13:00–15:00 (plecare 12:25)</span></div>
-        <div><span class="ic">🏋️</span><span><b>Pregătire fizică</b> · Luni + Joi</span></div>
-        <div><span class="ic">🤖</span><span><b>Robotică</b> · Miercuri 18:00–20:00</span></div>
-        <div><span class="ic">🇬🇧</span><span><b>Engleză Novakid</b> · Marți 17:00 + 18:00</span></div>
-        <div><span class="ic">📅</span><span><b>Sâmbătă (din ianuarie)</b> · Înot 08:00–10:00</span></div>
+<div class="wrap">
+  <header>
+    <div class="hello">Salut, familia Raportaru! 👋<small id="date"></small></div>
+    <div class="spacer"></div>
+    <div class="pill"><span id="wicon">🌡️</span><span><b id="wtemp">București</b> <span class="muted" id="wdesc">se încarcă vremea…</span></span></div>
+    <div class="clock" id="clock">--:--</div>
+  </header>
+  <div class="grid">
+    <div class="col">
+      <div class="card grow">
+        <h2><span class="ic">📅</span> Programul de azi</h2>
+        <div id="today"></div>
+      </div>
+      <div class="card">
+        <h2><span class="ic">🧾</span> Facturi</h2>
+        <div id="bills"></div>
       </div>
     </div>
-    <div class="card">
-      <h2>🧾 Facturi</h2>
-      <div id="bills"></div>
+    <div class="col">
+      <div class="card">
+        <h2><span class="ic">📈</span> Portofoliu TradeVille</h2>
+        <div class="pf-top">
+          <svg class="donut" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="13"/><g id="donut-segs"></g><text x="50" y="47" text-anchor="middle" fill="#f4f8ff" font-size="13" font-weight="800" id="donut-pct">—</text><text x="50" y="60" text-anchor="middle" fill="#a9c2e8" font-size="7.5">profit total</text></svg>
+          <div>
+            <div class="pf-total" id="pf-total">—</div>
+            <div class="small muted" id="pf-pl"></div>
+            <div class="small muted" id="pf-updated"></div>
+          </div>
+        </div>
+        <div id="pf-rows" style="margin-top:.6vh"></div>
+      </div>
+      <div class="card grow">
+        <h2><span class="ic">🧒</span> Săptămâna lui Luca</h2>
+        <div class="week">
+          <div>🏫 <span><b>Școală</b> · L–V 08:00–11:50</span></div>
+          <div>🏊 <span><b>Înot Dinamo</b> · L–V 13:00–15:00 (plecare 12:25)</span></div>
+          <div>🏋️ <span><b>Pregătire fizică</b> · Luni + Joi</span></div>
+          <div>🤖 <span><b>Robotică</b> · Miercuri 18:00–20:00</span></div>
+          <div>🇬🇧 <span><b>Engleză Novakid</b> · Marți 17:00 + 18:00</span></div>
+          <div>📅 <span><b>Sâmbătă (din ianuarie)</b> · Înot 08:00–10:00</span></div>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <h2>🏦 Curs BNR</h2>
-      <div id="fx" style="font-size:clamp(16px,1.4vw,22px)"></div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card">
-      <h2>🧑‍🎓 Luca — clasa a III-a H</h2>
-      <div class="luca"><div class="face">🧑‍🎒</div><div id="luca-today" style="font-size:clamp(15px,1.3vw,20px)"></div></div>
-      <div class="note" id="family-msg" style="margin-top:14px"></div>
-    </div>
-    <div class="card" style="flex:1">
-      <h2>🤖 Colțul lui Muse<span class="newdot" id="newdot" style="display:none"></span></h2>
-      <div class="muse">
-        <svg class="robot" id="robot" viewBox="0 0 100 100" role="img" aria-label="Muse">
-          <rect x="28" y="52" width="44" height="34" rx="9" fill="#ff9f43"/>
-          <rect x="24" y="14" width="52" height="42" rx="13" fill="#4da3ff"/>
-          <rect x="24" y="20" width="52" height="9" fill="#2f6fd0"/>
-          <circle cx="50" cy="24.5" r="3.4" fill="#dfe9ff"/>
-          <path d="M76 22 l10 4 l-10 4 z" fill="#2f6fd0"/>
-          <rect x="31" y="33" width="38" height="16" rx="8" fill="#0e1a30"/>
-          <circle cx="42" cy="41" r="3.2" fill="#7ee2ff"/>
-          <circle cx="58" cy="41" r="3.2" fill="#7ee2ff"/>
-          <rect class="lid" x="31" y="33" width="38" height="16" rx="8" fill="#4da3ff"/>
-          <rect x="14" y="58" width="14" height="8" rx="4" fill="#4da3ff"/>
-          <g class="arm-r"><rect x="72" y="56" width="14" height="8" rx="4" fill="#4da3ff"/><circle cx="87" cy="60" r="4.5" fill="#7ee2ff"/></g>
-          <rect x="36" y="64" width="28" height="18" rx="4" fill="#5b4bc4"/>
-          <rect class="scr" x="39" y="67" width="22" height="9" rx="2" fill="#a8ff9e"/>
-          <circle cx="42" cy="79" r="1.8" fill="#ff6b81"/><circle cx="58" cy="79" r="1.8" fill="#ffe08a"/>
-          <rect x="34" y="86" width="10" height="8" rx="3" fill="#2f6fd0"/>
-          <rect x="56" y="86" width="10" height="8" rx="3" fill="#2f6fd0"/>
-        </svg>
-        <div style="flex:1" id="muse-notes"></div>
+    <div class="col">
+      <div class="card">
+        <h2><span class="ic">🎒</span> Luca — clasa a III-a H</h2>
+        <div class="luca"><div class="face">🧑‍🎒</div><div id="luca-today" style="font-size:clamp(12px,1.8vh,17px);line-height:1.35"></div></div>
+        <div class="note" id="family-msg"></div>
+      </div>
+      <div class="card grow">
+        <h2><span class="ic">🤖</span> Colțul lui Muse<span class="newdot" id="newdot" style="display:none"></span></h2>
+        <div class="muse">
+          <svg class="robot" id="robot" viewBox="0 0 100 100" role="img" aria-label="Muse">
+            <rect x="28" y="52" width="44" height="34" rx="9" fill="#ff9f43"/>
+            <rect x="24" y="14" width="52" height="42" rx="13" fill="#4da3ff"/>
+            <rect x="24" y="20" width="52" height="9" fill="#2f6fd0"/>
+            <circle cx="50" cy="24.5" r="3.4" fill="#dfe9ff"/>
+            <path d="M76 22 l10 4 l-10 4 z" fill="#2f6fd0"/>
+            <rect x="31" y="33" width="38" height="16" rx="8" fill="#0e1a30"/>
+            <circle cx="42" cy="41" r="3.2" fill="#7ee2ff"/>
+            <circle cx="58" cy="41" r="3.2" fill="#7ee2ff"/>
+            <rect class="lid" x="31" y="33" width="38" height="16" rx="8" fill="#4da3ff"/>
+            <rect x="14" y="58" width="14" height="8" rx="4" fill="#4da3ff"/>
+            <g class="arm-r"><rect x="72" y="56" width="14" height="8" rx="4" fill="#4da3ff"/><circle cx="87" cy="60" r="4.5" fill="#7ee2ff"/></g>
+            <rect x="36" y="64" width="28" height="18" rx="4" fill="#5b4bc4"/>
+            <rect class="scr" x="39" y="67" width="22" height="9" rx="2" fill="#a8ff9e"/>
+            <circle cx="42" cy="79" r="1.8" fill="#ff6b81"/><circle cx="58" cy="79" r="1.8" fill="#ffe08a"/>
+            <rect x="34" y="86" width="10" height="8" rx="3" fill="#2f6fd0"/>
+            <rect x="56" y="86" width="10" height="8" rx="3" fill="#2f6fd0"/>
+          </svg>
+          <div style="flex:1;min-width:0" id="muse-notes"></div>
+        </div>
       </div>
     </div>
   </div>
+  <footer>
+    <div class="pill fx">🏦 <span id="fx">Curs BNR…</span></div>
+    <div class="spacer"></div>
+    <div class="small muted">Dashboard Muse · se actualizează automat</div>
+  </footer>
 </div>
 <script>
 const TZ = "Europe/Bucharest";
 const school = {1:["Limba și literatura română","Religie","Educație fizică","Arte vizuale și abilități practice"],2:["Matematică","Limba și literatura română","Științe ale naturii","Muzică și mișcare"],3:["Limba și literatura română","Limba și literatura română","Matematică","Arte vizuale și abilități practice"],4:["Matematică","Limba engleză","Limba și literatura română","Joc și mișcare"],5:["Matematică","Limba engleză","Educație fizică","Educație civică"]};
 const hours = ["08:00","09:00","10:05","11:05"];
+const COLORS = ["#4da3ff","#ffd166","#2ed573","#ff7b8f","#b388ff","#4dd0e1"];
 let DATA = null, lastNotes = "";
 function nowRO(){ return new Date(new Date().toLocaleString("en-US",{timeZone:TZ})); }
 function fmt(n){ return n.toLocaleString("ro-RO",{minimumFractionDigits:2,maximumFractionDigits:2}); }
@@ -158,7 +184,7 @@ function render(){
   let nextIdx = ev.findIndex(e=>e.t>cur);
   document.getElementById("today").innerHTML = ev.length ? ev.map((e,i)=>{
     const cls = e.t<=cur ? (i===nextIdx-1?"now":"done") : (i===nextIdx?"now":"");
-    return `<div class="ev ${cls}"><span class="h">${e.t}</span><span class="x">${e.x}</span>${e.tag?`<span class="tag">${e.tag}</span>`:""}</div>`;
+    return `<div class="ev ${cls}"><span class="h">${e.t}</span><span>${e.x}</span>${e.tag?`<span class="tag">${e.tag}</span>`:""}</div>`;
   }).join("") : `<div class="muted">Zi liberă 🎉</div>`;
   const dow = d.getDay();
   document.getElementById("luca-today").innerHTML = (dow>=1&&dow<=5) ? "<b>Azi la școală:</b><br>"+school[dow].join(" · ") : "Weekend — fără școală 🎉";
@@ -173,17 +199,27 @@ async function weather(){
     document.getElementById("wicon").textContent = desc.includes("snow")?"❄️":desc.includes("rain")?"🌧️":desc.includes("cloud")||desc.includes("overcast")?"☁️":"☀️";
   }catch(e){ document.getElementById("wdesc").textContent="vremea nu s-a putut încărca"; }
 }
+function donut(positions){
+  const total = positions.reduce((s,p)=>s+p.value,0); const C = 2*Math.PI*40; let off = 0;
+  document.getElementById("donut-segs").innerHTML = positions.map((p,i)=>{
+    const len = total ? (p.value/total)*C : 0;
+    const seg = `<circle cx="50" cy="50" r="40" fill="none" stroke="${COLORS[i%COLORS.length]}" stroke-width="13" stroke-dasharray="${Math.max(len-1.5,0)} ${C-len+1.5}" stroke-dashoffset="${-off}" transform="rotate(-90 50 50)"/>`;
+    off += len; return seg;
+  }).join("");
+}
 async function loadData(){
   try{
     const r = await fetch("data.json?t="+Date.now()); DATA = await r.json();
     const p = DATA.portfolio;
     document.getElementById("pf-total").textContent = fmt(p.total_value_ron)+" RON";
-    document.getElementById("pf-pl").innerHTML = `Profit total <span class="${p.total_pl_ron>=0?"pl-pos":"pl-neg"}">${p.total_pl_ron>=0?"+":""}${fmt(p.total_pl_ron)} RON (${p.total_pl_pct>=0?"+":""}${p.total_pl_pct}%)</span> · numerar ${fmt(p.cash_ron)} RON`;
-    document.getElementById("pf-rows").innerHTML = p.positions.map(x=>`<div class="row"><span><b>${x.symbol}</b> <span class="muted small">${x.qty.toLocaleString("ro-RO")} buc</span></span><span>${fmt(x.value)} RON <span class="${x.pl_pct>=0?"pl-pos":"pl-neg"}">${x.pl_pct>=0?"+":""}${x.pl_pct}%</span></span></div>`).join("");
+    document.getElementById("donut-pct").textContent = (p.total_pl_pct>=0?"+":"")+p.total_pl_pct+"%";
+    document.getElementById("pf-pl").innerHTML = `Profit <span class="${p.total_pl_ron>=0?"pos":"neg"}">${p.total_pl_ron>=0?"+":""}${fmt(p.total_pl_ron)} RON</span> · numerar ${fmt(p.cash_ron)} RON`;
+    document.getElementById("pf-rows").innerHTML = p.positions.map((x,i)=>`<div class="row"><span><span class="dot" style="background:${COLORS[i%COLORS.length]}"></span><b>${x.symbol}</b> <span class="muted small">${x.qty.toLocaleString("ro-RO")} buc</span></span><span>${fmt(x.value)} RON <span class="${x.pl_pct>=0?"pos":"neg"}">${x.pl_pct>=0?"+":""}${x.pl_pct}%</span></span></div>`).join("");
+    donut(p.positions);
     document.getElementById("pf-updated").textContent = "actualizat "+new Date(DATA.updated_at).toLocaleString("ro-RO",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
     document.getElementById("bills").innerHTML = DATA.bills.map(b=>`<div class="row"><span><b>${b.name}</b> <span class="muted small">${b.detail}</span></span><span class="badge ${b.tone}">${b.status}</span></div>`).join("");
     const fx = DATA.fxbnr;
-    document.getElementById("fx").textContent = `EUR ${fx.EUR} · USD ${fx.USD} · GBP ${fx.GBP} · CHF ${fx.CHF}`;
+    document.getElementById("fx").innerHTML = `Curs BNR (${fx.date.split("-").reverse().join(".")}): <b>EUR ${fx.EUR}</b> · <b>USD ${fx.USD}</b> · <b>GBP ${fx.GBP}</b> · <b>CHF ${fx.CHF}</b>`;
     document.getElementById("family-msg").textContent = "📌 "+DATA.family_message;
     const notesHtml = DATA.muse_notes.map(n=>`<div class="muse-note"><div class="tm">${n.time}</div>${n.text}</div>`).join("");
     if(notesHtml !== lastNotes){ if(lastNotes){ document.getElementById("newdot").style.display="inline-block"; const rb=document.getElementById("robot"); rb.classList.remove("jump"); void rb.offsetWidth; rb.classList.add("jump"); } lastNotes = notesHtml; document.getElementById("muse-notes").innerHTML = notesHtml; }

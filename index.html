@@ -64,6 +64,10 @@
   .newdot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff9f43;margin-left:.5vw;animation:pulse 1.6s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
   footer{display:flex;gap:1.2vw;align-items:center}
+  .focus{display:flex;gap:1vw;align-items:center;background:linear-gradient(90deg,rgba(255,159,67,.28),rgba(77,163,255,.22));border:1px solid rgba(255,209,102,.5);border-radius:18px;padding:1.1vh 1.2vw;backdrop-filter:blur(14px)}
+  .focus .ft{font-size:clamp(15px,2.3vh,24px);font-weight:800}
+  .focus .fx2{font-size:clamp(12px,1.8vh,18px);color:#e8f1ff}
+
   .fx{font-size:clamp(12px,1.8vh,18px)}
   .fx b{color:#7cc0ff}
   @media (max-width:1000px){.grid{grid-template-columns:1fr 1fr}body{overflow:auto}}
@@ -78,6 +82,7 @@
     <div class="pill"><span id="wicon">🌡️</span><span><b id="wtemp">București</b> <span class="muted" id="wdesc">se încarcă vremea…</span></span></div>
     <div class="clock" id="clock">--:--</div>
   </header>
+  <div class="focus" id="focus" style="display:none"><span style="font-size:3vh">⭐</span><div><div class="ft" id="focus-title"></div><div class="fx2" id="focus-text"></div></div></div>
   <div class="grid">
     <div class="col">
       <div class="card grow">
@@ -221,6 +226,8 @@ async function loadData(){
     const fx = DATA.fxbnr;
     document.getElementById("fx").innerHTML = `Curs BNR (${fx.date.split("-").reverse().join(".")}): <b>EUR ${fx.EUR}</b> · <b>USD ${fx.USD}</b> · <b>GBP ${fx.GBP}</b> · <b>CHF ${fx.CHF}</b>`;
     document.getElementById("family-msg").textContent = "📌 "+DATA.family_message;
+    if(DATA.focus && DATA.focus.title){ document.getElementById("focus").style.display="flex"; document.getElementById("focus-title").textContent = DATA.focus.title; document.getElementById("focus-text").textContent = DATA.focus.text||""; }
+
     const notesHtml = DATA.muse_notes.map(n=>`<div class="muse-note"><div class="tm">${n.time}</div>${n.text}</div>`).join("");
     if(notesHtml !== lastNotes){ if(lastNotes){ document.getElementById("newdot").style.display="inline-block"; const rb=document.getElementById("robot"); rb.classList.remove("jump"); void rb.offsetWidth; rb.classList.add("jump"); } lastNotes = notesHtml; document.getElementById("muse-notes").innerHTML = notesHtml; }
     render();

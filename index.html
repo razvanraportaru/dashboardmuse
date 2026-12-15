@@ -173,7 +173,7 @@ function todayEvents(d){
     ev.push({t:"13:00",x:"🏊 Înot CS Dinamo (până la 15:00)"});
     if(dow===1||dow===4) ev.push({t:"15:00",x:"🏋️ Pregătire fizică Dinamo"});
   }
-  if(dow===2){ ev.push({t:"17:00",x:"🇬🇧 Lecție engleză Novakid",tag:"de confirmat"}); ev.push({t:"18:00",x:"🇬🇧 Lecție engleză Novakid",tag:"de confirmat"}); }
+  if(dow===2){ const iso2 = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); const ntag = (DATA && DATA.novakid && DATA.novakid[iso2]) ? DATA.novakid[iso2] : "de confirmat"; ev.push({t:"17:00",x:"🇬🇧 Lecție engleză Novakid",tag:ntag}); ev.push({t:"18:00",x:"🇬🇧 Lecție engleză Novakid",tag:ntag}); }
   if(dow===3) ev.push({t:"18:00",x:"🤖 Robotică (până la 20:00)"});
   if(dow===6 && d.getMonth()===0) ev.push({t:"08:00",x:"🏊 Înot Dinamo (până la 10:00)"});
   if(DATA){ const iso = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");

@@ -113,7 +113,7 @@
           <div>🏫 <span><b>Școală</b> · L–V 08:00–11:50</span></div>
           <div>🏊 <span><b>Înot Dinamo</b> · L–V 13:00–15:00 (plecare 12:25)</span></div>
           <div>🏋️ <span><b>Pregătire fizică</b> · Luni + Joi</span></div>
-          <div>🤖 <span><b>Robotică</b> · Miercuri 18:00–20:00</span></div>
+          <div>🤖 <span><b>Robotică</b> · Miercuri 18:00–20:00 (pauză 23 dec–6 ian, reluare 13 ian)</span></div>
           <div>🇬🇧 <span><b>Engleză Novakid</b> · Marți 17:00 + 18:00</span></div>
           <div>📅 <span><b>Sâmbătă (din ianuarie)</b> · Înot 08:00–10:00</span></div>
         </div>
@@ -157,7 +157,8 @@ function todayEvents(d){
     if(dow===1||dow===4) ev.push({t:"15:00",x:"🏋️ Pregătire fizică Dinamo"});
   }
   if(dow===2){ const iso2 = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); const ntag = (DATA && DATA.novakid && DATA.novakid[iso2]) ? DATA.novakid[iso2] : "de confirmat"; ev.push({t:"17:00",x:"🇬🇧 Lecție engleză Novakid",tag:ntag}); ev.push({t:"18:00",x:"🇬🇧 Lecție engleză Novakid",tag:ntag}); }
-  if(dow===3) ev.push({t:"18:00",x:"🤖 Robotică (până la 20:00)"});
+  const isoD = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  if(dow===3){ if(["2026-12-23","2026-12-30","2027-01-06"].includes(isoD)) ev.push({t:"18:00",x:"🤖 Robotică — pauză de sărbători (reluare 13 ian)"}); else ev.push({t:"18:00",x:"🤖 Robotică (până la 20:00)"}); }
   if(dow===6 && d.getMonth()===0) ev.push({t:"08:00",x:"🏊 Înot Dinamo (până la 10:00)"});
   if(DATA){ const iso = d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
     (DATA.today_extra||[]).filter(e=>e.date===iso).forEach(e=>ev.push({t:e.time,x:(e.icon||"📌")+" "+e.title})); }

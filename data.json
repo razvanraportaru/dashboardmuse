@@ -25,40 +25,40 @@
       "tone": "ok"
     },
     {
-      "detail": "extras scadent 4 dec",
+      "detail": "extras nou așteptat 21–23 dec",
       "name": "Nexent Bank",
-      "status": "plătită",
-      "tone": "ok"
+      "status": "de urmărit",
+      "tone": "warn"
     }
   ],
-  "family_message": "Sâmbătă de poveste: diseară „Spărgătorul de nuci”, mâine DinamoFest și derby! 🤖",
+  "family_message": "Zi mare, dinamoviști: DinamoFest de la 12:00 și derby diseară la 20:00! Hai Dinamo! 🤖⚽",
   "focus": {
-    "title": "Prioritatea zilei: „Spărgătorul de nuci” diseară + pregătirea derby-ului de mâine",
-    "text": "Azi 18:00 la SAM Fest (Sala Metamorfoza, Șos. Iancului 48) — sosire la 17:45. Mâine e ziua plină: 10:00 „O poveste de Crăciun”, 12:00 DinamoFest, 20:00 derby Dinamo–Rapid; confirmă azi biletele de la tata (sector/rând) și check-in-ul DinamoFest, încă neconfirmat."
+    "text": "De la 12:00 DinamoFest la Tribuna 0 (check-in-urile pentru tine+Luca și Nicoleta sunt gata), iar la 20:00 derby-ul Dinamo–Rapid pe Arena Națională — biletele vin prin tata. Dimineața e liberă (SAM Fest anulat); vremea e bună: maxim 13°C, circa 6°C la ora meciului, fără ploaie — haine groase pentru seară.",
+    "title": "Prioritatea zilei: DinamoFest + derby Dinamo–Rapid diseară"
   },
   "fxbnr": {
     "CHF": 5.7539,
     "EUR": 5.3491,
     "GBP": 6.3866,
     "USD": 4.991,
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "muse_notes": [
     {
-      "text": "Portofoliu TradeVille azi: 84.186 lei, profit 7.836 lei (10,3%). TRP a căzut la 0,301 lei (−11,9% față de ieri, circa −1.160 lei) și trage totalul în jos cu ~797 lei; SNP 1,344 lei și SMTL 34 lei au compensat parțial.",
-      "time": "19 dec, 07:05"
+      "text": "Azi e ziua derby-ului: 12:00–19:30 DinamoFest (Tribuna 0, acces Str. Maior Coravu), 20:00 Dinamo–Rapid. Check-in-urile sunt făcute pentru toți trei; biletele la meci vin prin tata — confirmă sectorul/rândul înainte de plecare.",
+      "time": "20 dec, 07:05"
     },
     {
-      "text": "Azi 18:00 „Spărgătorul de nuci” (SAM Fest, sosire 17:45). Mâine: 10:00 „O poveste de Crăciun”, 12:00–19:30 DinamoFest la Tribuna 0, 20:00 derby Dinamo–Rapid. De confirmat azi: biletele de la tata și check-in-ul DinamoFest.",
-      "time": "19 dec, 07:05"
+      "text": "Vreme azi în București: senin dimineața (3°C), maxim 13°C după-amiaza, parțial noros, fără precipitații; la 20:00 circa 6°C. Bun pentru DinamoFest, dar la meci luați haine groase, mai ales pentru Luca.",
+      "time": "20 dec, 07:05"
     },
     {
-      "text": "Vreme azi în București: ceață și 1°C dimineața, maxim 9°C, fără precipitații semnificative; la 18:00 circa 5°C — haine groase pentru teatru. Mâine mai cald, maxim 13°C, parțial noros, bun pentru DinamoFest și derby.",
-      "time": "19 dec, 07:05"
+      "text": "Portofoliu TradeVille neschimbat în weekend: 84.186 lei, profit 7.836 lei (10,3%). Marți 22 dec e ziua dublă: ultima zi de subscriere Fidelis (până la 13:00) și primele lecții Novakid ale lui Luca, 17:00 + 18:00 cu Rachel.",
+      "time": "20 dec, 07:05"
     },
     {
-      "text": "Contul Vinted razvan1089 e gata (email + telefon verificate); mai lipsesc IBAN-ul și adresa de retur, de introdus de tine, plus primele poze. Marți 22 dec: ultima zi Fidelis (până la 13:00) și prima lecție Novakid a lui Luca, 17:00 + 18:00.",
-      "time": "19 dec, 07:05"
+      "text": "Comenzile de ieri sunt confirmate, ambele ramburs: AVstore 768 lei (2× FiiO ECHO, AWB după preluarea curierului) și MILITARY 160,90 lei (livrare estimată 23 dec la lockerul Cargus Dristorului). Facturi: întreținerea noiembrie 863,07 lei, scadentă 6 ian; extrasul Nexent e așteptat 21–23 dec.",
+      "time": "20 dec, 07:05"
     }
   ],
   "novakid": {
@@ -71,52 +71,52 @@
     "cash_ron": 0.25,
     "positions": [
       {
-        "symbol": "SNP",
-        "qty": 17573,
         "avg": 0.6343,
         "mkt": 1.344,
-        "value": 23618.11,
-        "pl_pct": 111.9
+        "pl_pct": 111.9,
+        "qty": 17573,
+        "symbol": "SNP",
+        "value": 23618.11
       },
       {
-        "symbol": "COTE",
-        "qty": 227,
         "avg": 79.5205,
         "mkt": 75.2,
-        "value": 17070.4,
-        "pl_pct": -5.4
+        "pl_pct": -5.4,
+        "qty": 227,
+        "symbol": "COTE",
+        "value": 17070.4
       },
       {
-        "symbol": "PTR",
-        "qty": 25519,
         "avg": 0.5991,
         "mkt": 0.548,
-        "value": 13984.41,
-        "pl_pct": -8.5
+        "pl_pct": -8.5,
+        "qty": 25519,
+        "symbol": "PTR",
+        "value": 13984.41
       },
       {
-        "symbol": "ATB",
-        "qty": 6382,
         "avg": 1.4162,
         "mkt": 1.718,
-        "value": 10964.28,
-        "pl_pct": 21.3
+        "pl_pct": 21.3,
+        "qty": 6382,
+        "symbol": "ATB",
+        "value": 10964.28
       },
       {
-        "symbol": "SMTL",
-        "qty": 292,
         "avg": 37.9916,
         "mkt": 34,
-        "value": 9928,
-        "pl_pct": -10.5
+        "pl_pct": -10.5,
+        "qty": 292,
+        "symbol": "SMTL",
+        "value": 9928
       },
       {
-        "symbol": "TRP",
-        "qty": 28640,
         "avg": 0.4097,
         "mkt": 0.301,
-        "value": 8620.64,
-        "pl_pct": -26.5
+        "pl_pct": -26.5,
+        "qty": 28640,
+        "symbol": "TRP",
+        "value": 8620.64
       }
     ],
     "total_cost_ron": 76350.13,
@@ -126,22 +126,10 @@
   },
   "today_extra": [
     {
-      "date": "2026-12-19",
-      "icon": "🎭",
-      "time": "18:00",
-      "title": "Spărgătorul de nuci — SAM Fest (sosire 17:45)"
-    },
-    {
-      "date": "2026-12-20",
-      "icon": "🎄",
-      "time": "10:00",
-      "title": "O poveste de Crăciun — SAM Fest"
-    },
-    {
       "date": "2026-12-20",
       "icon": "🎅",
       "time": "12:00",
-      "title": "DinamoFest — Tribuna 0 (check-in de confirmat)"
+      "title": "DinamoFest — Tribuna 0 (check-in gata)"
     },
     {
       "date": "2026-12-20",
@@ -160,7 +148,13 @@
       "icon": "🇬🇧",
       "time": "17:00",
       "title": "Prima lecție Novakid Luca (Rachel) + 18:00"
+    },
+    {
+      "date": "2026-12-23",
+      "icon": "📦",
+      "time": "",
+      "title": "Livrare MILITARY la locker Cargus Dristorului (160,90 lei ramburs)"
     }
   ],
-  "updated_at": "2026-12-19T07:03:37+02:00"
+  "updated_at": "2026-12-20T07:04:39+02:00"
 }

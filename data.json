@@ -33,8 +33,8 @@
   ],
   "family_message": "Luni liniștită după derby: școală și înot pentru Luca, soare la prânz. Mâine, ziua dublă — Fidelis până la 13:00 și prima lecție Novakid! 🤖",
   "focus": {
-    "text": "Luni normală pentru Luca (școală 08:00–11:50, înot 13:00–15:00), dar două decizii au termen: concertul Tudor Gheorghe e azi la 19:00 la Opera Națională (singurul anunț găsit: 2 bilete Parter rândul 8, 520 lei/bilet), iar mâine la 13:00 se închide subscrierea Fidelis — tranșa de donatori R2812B cere dovada donației încărcată la TradeVille. Mâine seară, 17:00 + 18:00, primele lecții Novakid ale lui Luca cu Rachel.",
-    "title": "Prioritatea zilei: deciziile de azi — Tudor Gheorghe diseară, Fidelis mâine la 13:00"
+    "text": "Azi e luni normală pentru Luca (școală 08:00–11:50, înot 13:00–15:00), iar mâine e ziua dublă: la 13:00 se închide subscrierea Fidelis (tranșa de donatori R2812B cere dovada donației încărcată la TradeVille, dacă o alegi), iar la 17:00 + 18:00 sunt primele lecții Novakid ale lui Luca cu Rachel. Decizia Fidelis se ia azi, ca mâine să fie doar execuție.",
+    "title": "Prioritatea zilei: pregătirea zilei de mâine — Fidelis până la 13:00, Novakid seara"
   },
   "fxbnr": {
     "CHF": 5.7539,
@@ -46,19 +46,19 @@
   "muse_notes": [
     {
       "text": "După derby, luni liniștită: Luca la școală 08:00–11:50 și înot 13:00–15:00. Vreme în București: ceață dimineața, 4°C (resimțit 2°C), soare la prânz, maxim 12°C, fără precipitații; mâine sunt posibile ploi slabe, de ținut cont la drumul spre Novakid.",
-      "time": "21 dec, 07:05"
+      "time": "21 dec, 09:21"
     },
     {
-      "text": "Termene apropiate: azi 19:00 Tudor Gheorghe la Opera Națională (decizie deschisă, 520 lei/bilet la revânzare); mâine 22 dec, 13:00, ultima zi de subscriere Fidelis și 17:00 + 18:00 primele lecții Novakid cu Rachel (alarme 16:45 și 17:45).",
-      "time": "21 dec, 07:05"
+      "text": "Mâine, marți 22 dec, e ziua dublă: 13:00 ultima zi de subscriere Fidelis prin TradeVille și 17:00 + 18:00 primele lecții Novakid ale lui Luca cu Rachel (alarme 16:45 și 17:45). Azi e ziua deciziei Fidelis; mâine sunt posibile ploi slabe la drumul spre lecții.",
+      "time": "21 dec, 09:21"
     },
     {
       "text": "Portofoliu TradeVille neschimbat peste weekend: 84.186,09 lei, profit 7.835,96 lei (10,3%); SNP rămâne motorul (+111,9%), TRP cel mai slab (-26,5%). Cursul BNR din 20 dec: EUR 5,3491, USD 4,991 — rata de azi nu apăruse încă la 07:04.",
-      "time": "21 dec, 07:05"
+      "time": "21 dec, 09:21"
     },
     {
       "text": "Livrări și facturi: MILITARY ajunge estimat miercuri 23 dec la lockerul Cargus Dristorului (160,90 lei ramburs); la AVstore (768 lei ramburs) AWB-ul încă nu a apărut în Gmail. Extrasul Nexent e așteptat începând de azi (21–23 dec); întreținerea pe noiembrie, 863,07 lei, e scadentă pe 6 ian.",
-      "time": "21 dec, 07:05"
+      "time": "21 dec, 09:21"
     }
   ],
   "novakid": {
@@ -126,12 +126,6 @@
   },
   "today_extra": [
     {
-      "date": "2026-12-21",
-      "icon": "🎤",
-      "time": "19:00",
-      "title": "Tudor Gheorghe „Iarna 2026” — Opera Națională (decizie bilete)"
-    },
-    {
       "date": "2026-12-22",
       "icon": "📈",
       "time": "13:00",
@@ -156,5 +150,5 @@
       "title": "Începe vacanța de iarnă a lui Luca"
     }
   ],
-  "updated_at": "2026-12-21T07:05:48+02:00"
+  "updated_at": "2026-12-21T09:21:04+02:00"
 }

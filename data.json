@@ -25,40 +25,40 @@
       "tone": "ok"
     },
     {
-      "detail": "extras nou așteptat 21–23 dec (de azi)",
+      "detail": "extras așteptat 21–23 dec, încă neapărut",
       "name": "Nexent Bank",
       "status": "de urmărit",
       "tone": "warn"
     }
   ],
-  "family_message": "Luni liniștită după derby: școală și înot pentru Luca, soare la prânz. Mâine, ziua dublă — Fidelis până la 13:00 și prima lecție Novakid! 🤖",
+  "family_message": "Marți mare: Fidelis până la 13:00, primele lecții Novakid ale lui Luca la 17:00 și playerele ECHO așteptate azi. Ploi slabe după prânz — umbrelă la îndemână! 🤖",
   "focus": {
-    "text": "Azi e luni normală pentru Luca (școală 08:00–11:50, înot 13:00–15:00), iar mâine e ziua dublă: la 13:00 se închide subscrierea Fidelis (tranșa de donatori R2812B cere dovada donației încărcată la TradeVille, dacă o alegi), iar la 17:00 + 18:00 sunt primele lecții Novakid ale lui Luca cu Rachel. Decizia Fidelis se ia azi, ca mâine să fie doar execuție.",
-    "title": "Prioritatea zilei: pregătirea zilei de mâine — Fidelis până la 13:00, Novakid seara"
+    "text": "Azi la 13:00 e ultima șansă de subscriere Fidelis prin TradeVille (tranșa de donatori R2812B cere dovada donației încărcată, dacă o alegi) — decizia nu mai poate aștepta. Seara, la 17:00 + 18:00, Luca are primele lecții Novakid cu Rachel (alarme 16:45 și 17:45), iar azi sunt așteptate și cele două playere FiiO ECHO (768 lei ramburs).",
+    "title": "Prioritatea zilei: Fidelis se închide azi la 13:00, Novakid diseară la 17:00"
   },
   "fxbnr": {
-    "CHF": 5.7539,
-    "EUR": 5.3491,
-    "GBP": 6.3866,
-    "USD": 4.991,
-    "date": "2026-12-20"
+    "CHF": 5.7625,
+    "EUR": 5.3493,
+    "GBP": 6.3907,
+    "USD": 4.9975,
+    "date": "2026-12-21"
   },
   "muse_notes": [
     {
-      "text": "După derby, luni liniștită: Luca la școală 08:00–11:50 și înot 13:00–15:00. Vreme în București: ceață dimineața, 4°C (resimțit 2°C), soare la prânz, maxim 12°C, fără precipitații; mâine sunt posibile ploi slabe, de ținut cont la drumul spre Novakid.",
-      "time": "21 dec, 09:21"
+      "text": "Marți plină: Luca la școală 08:00–11:50 și înot 13:00–15:00, apoi primele lecții Novakid cu Rachel la 17:00 + 18:00 (alarme 16:45 și 17:45). Vreme în București: 8°C dimineața, maxim ~14°C, ploi slabe de la prânz — umbrelă la drumurile de după-amiază.",
+      "time": "22 dec, 07:05"
     },
     {
-      "text": "Mâine, marți 22 dec, e ziua dublă: 13:00 ultima zi de subscriere Fidelis prin TradeVille și 17:00 + 18:00 primele lecții Novakid ale lui Luca cu Rachel (alarme 16:45 și 17:45). Azi e ziua deciziei Fidelis; mâine sunt posibile ploi slabe la drumul spre lecții.",
-      "time": "21 dec, 09:21"
+      "text": "Termen dur azi: subscrierea Fidelis se închide la 13:00 prin TradeVille. Dacă alegi tranșa de donatori R2812B, dovada donației trebuie încărcată înainte; altfel tranșele standard rămân deschise până la 13:00.",
+      "time": "22 dec, 07:05"
     },
     {
-      "text": "Portofoliu TradeVille neschimbat peste weekend: 84.186,09 lei, profit 7.835,96 lei (10,3%); SNP rămâne motorul (+111,9%), TRP cel mai slab (-26,5%). Cursul BNR din 20 dec: EUR 5,3491, USD 4,991 — rata de azi nu apăruse încă la 07:04.",
-      "time": "21 dec, 09:21"
+      "text": "Portofoliu TradeVille în creștere: 85.000,68 lei. profit 8.650,55 lei (11,3%). cu +814.59 lei față de ieri, TRP a sărit de la 0.301 la 0.327 lei (+8.6%. +744.62 lei). SNP rămâne motorul (+111.1%), Curs BNR 21 dec: EUR 5.3493. USD 4.9975,",
+      "time": "22 dec, 07:05"
     },
     {
-      "text": "Livrări și facturi: MILITARY ajunge estimat miercuri 23 dec la lockerul Cargus Dristorului (160,90 lei ramburs); la AVstore (768 lei ramburs) AWB-ul încă nu a apărut în Gmail. Extrasul Nexent e așteptat începând de azi (21–23 dec); întreținerea pe noiembrie, 863,07 lei, e scadentă pe 6 ian.",
-      "time": "21 dec, 09:21"
+      "text": "Livrări: cele 2 playere FiiO ECHO (AVstore #518899, AWB 7000194367295, 768 lei ramburs) sunt așteptate azi — firmware v3.1.0 înainte de încărcarea muzicii. MILITARY ajunge estimat mâine, 23 dec, la lockerul Cargus Dristorului (160,90 lei ramburs); mâine începe și vacanța de iarnă a lui Luca. Extrasul Nexent (21–23 dec) încă nu a apărut în Gmail.",
+      "time": "22 dec, 07:05"
     }
   ],
   "novakid": {
@@ -72,57 +72,57 @@
     "positions": [
       {
         "avg": 0.6343,
-        "mkt": 1.344,
-        "pl_pct": 111.9,
+        "mkt": 1.339,
+        "pl_pct": 111.1,
         "qty": 17573,
         "symbol": "SNP",
-        "value": 23618.11
+        "value": 23530.25
       },
       {
         "avg": 79.5205,
-        "mkt": 75.2,
-        "pl_pct": -5.4,
+        "mkt": 76.2,
+        "pl_pct": -4.2,
         "qty": 227,
         "symbol": "COTE",
-        "value": 17070.4
+        "value": 17297.4
       },
       {
         "avg": 0.5991,
-        "mkt": 0.548,
-        "pl_pct": -8.5,
+        "mkt": 0.542,
+        "pl_pct": -9.5,
         "qty": 25519,
         "symbol": "PTR",
-        "value": 13984.41
+        "value": 13831.3
       },
       {
         "avg": 1.4162,
-        "mkt": 1.718,
-        "pl_pct": 21.3,
+        "mkt": 1.722,
+        "pl_pct": 21.6,
         "qty": 6382,
         "symbol": "ATB",
-        "value": 10964.28
+        "value": 10989.8
       },
       {
         "avg": 37.9916,
-        "mkt": 34,
-        "pl_pct": -10.5,
+        "mkt": 34.2,
+        "pl_pct": -10.0,
         "qty": 292,
         "symbol": "SMTL",
-        "value": 9928
+        "value": 9986.4
       },
       {
         "avg": 0.4097,
-        "mkt": 0.301,
-        "pl_pct": -26.5,
+        "mkt": 0.327,
+        "pl_pct": -20.2,
         "qty": 28640,
         "symbol": "TRP",
-        "value": 8620.64
+        "value": 9365.28
       }
     ],
     "total_cost_ron": 76350.13,
-    "total_pl_pct": 10.3,
-    "total_pl_ron": 7835.96,
-    "total_value_ron": 84186.09
+    "total_pl_pct": 11.3,
+    "total_pl_ron": 8650.55,
+    "total_value_ron": 85000.68
   },
   "today_extra": [
     {
@@ -138,6 +138,12 @@
       "title": "Prima lecție Novakid Luca (Rachel) + 18:00"
     },
     {
+      "date": "2026-12-22",
+      "icon": "🎧",
+      "time": "",
+      "title": "Livrare așteptată: 2× FiiO ECHO (768 lei ramburs)"
+    },
+    {
       "date": "2026-12-23",
       "icon": "📦",
       "time": "",
@@ -150,5 +156,5 @@
       "title": "Începe vacanța de iarnă a lui Luca"
     }
   ],
-  "updated_at": "2026-12-21T09:21:04+02:00"
+  "updated_at": "2026-12-22T07:05:00+02:00"
 }

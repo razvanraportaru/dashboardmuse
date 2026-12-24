@@ -7,6 +7,12 @@
       "tone": "warn"
     },
     {
+      "detail": "141,39 lei, scadent 4 ian (minim 4,24 lei)",
+      "name": "Nexent Bank",
+      "status": "de plată",
+      "tone": "warn"
+    },
+    {
       "detail": "credit −113,02 lei (factura dec.)",
       "name": "Hidroelectrica",
       "status": "nimic de plată",
@@ -19,142 +25,130 @@
       "tone": "ok"
     },
     {
-      "detail": "26,80 lei",
+      "detail": "26,80 lei, scadență 10 ian",
       "name": "Orange YOXO",
       "status": "plată automată",
       "tone": "ok"
-    },
-    {
-      "detail": "extras așteptat 21–23 dec, încă neapărut",
-      "name": "Nexent Bank",
-      "status": "de urmărit",
-      "tone": "warn"
     }
   ],
-  "family_message": "Marți mare: Fidelis până la 13:00, primele lecții Novakid ale lui Luca la 17:00 și playerele ECHO așteptate azi. Ploi slabe după prânz — umbrelă la îndemână! 🤖",
+  "family_message": "Ajun fericit! 🎄 Luca e în vacanță, plouă afară, în casă e cald. Pregătim Crăciunul împreună, fără grabă. 🤖🎅",
   "focus": {
-    "text": "Azi la 13:00 e ultima șansă de subscriere Fidelis prin TradeVille (tranșa de donatori R2812B cere dovada donației încărcată, dacă o alegi) — decizia nu mai poate aștepta. Seara, la 17:00 + 18:00, Luca are primele lecții Novakid cu Rachel (alarme 16:45 și 17:45), iar azi sunt așteptate și cele două playere FiiO ECHO (768 lei ramburs).",
-    "title": "Prioritatea zilei: Fidelis se închide azi la 13:00, Novakid diseară la 17:00"
+    "text": "Rezervarea Altex ATR000066551105 (Hisense 50E7S, 1.499,90 lei, Media Galaxy București Mall Vitan) e valabilă azi până la închiderea mallului, la 18:00; confirmarea magazinului nu sosise pe email dimineața. Afară plouă toată ziua (6–8°C, ~19 mm) — drumul mai bine dimineață, cu umbrelă. Coletul MILITARY e deja ridicat din locker, urmărire închisă.",
+    "title": "Prioritatea zilei: Ajunul Crăciunului — televizorul rezervat se ridică azi până la 18:00"
   },
   "fxbnr": {
-    "CHF": 5.7625,
+    "CHF": 5.7837,
     "EUR": 5.3493,
-    "GBP": 6.3907,
-    "USD": 4.9975,
-    "date": "2026-12-21"
+    "GBP": 6.3903,
+    "USD": 5.0073,
+    "date": "2026-12-23"
   },
   "muse_notes": [
     {
-      "text": "Marți plină: Luca la școală 08:00–11:50 și înot 13:00–15:00, apoi primele lecții Novakid cu Rachel la 17:00 + 18:00 (alarme 16:45 și 17:45). Vreme în București: 8°C dimineața, maxim ~14°C, ploi slabe de la prânz — umbrelă la drumurile de după-amiază.",
-      "time": "22 dec, 07:05"
+      "text": "Ajunul Crăciunului 🎅 Ploaie toată ziua în București, 6–8°C (până la ~19 mm), mâine ploaie slabă, 5–7°C. Luca e în vacanță; diseară la 21:00 concert Andra la Târgul de Crăciun din Piața Constituției, dacă vremea vă lasă.",
+      "time": "24 dec, 07:05"
     },
     {
-      "text": "Termen dur azi: subscrierea Fidelis se închide la 13:00 prin TradeVille. Dacă alegi tranșa de donatori R2812B, dovada donației trebuie încărcată înainte; altfel tranșele standard rămân deschise până la 13:00.",
-      "time": "22 dec, 07:05"
+      "text": "De ridicat azi până la 18:00: televizorul Hisense 50E7S rezervat la Altex (1.499,90 lei, Media Galaxy București Mall Vitan); confirmarea magazinului nu sosise pe email dimineața. Coletul MILITARY a fost ridicat din locker — gata, fără griji de termen.",
+      "time": "24 dec, 07:05"
     },
     {
-      "text": "Portofoliu TradeVille în creștere: 85.000,68 lei, profit 8.650,55 lei (11,3%), cu +814,59 lei față de ieri. TRP a sărit de la 0,301 la 0,327 lei (+8,6%, +744,64 lei), SNP rămâne motorul (+111,1%). Curs BNR 21 dec: EUR 5,3493, USD 4,9975.",
-      "time": "22 dec, 07:05"
+      "text": "Portofoliu TradeVille: 85.943,54 lei, profit 9.593,41 lei (12,6%), +284,28 lei față de ieri. SNP +0,8% (+176 lei) și COTE +0,8% (+136 lei) au tras în sus; SMTL −0,3%, ATB −0,1%. Curs BNR 23 dec: EUR 5,3493, USD 5,0073.",
+      "time": "24 dec, 07:05"
     },
     {
-      "text": "Livrări: cele 2 playere FiiO ECHO (AVstore #518899, AWB 7000194367295, 768 lei ramburs) sunt așteptate azi — firmware v3.1.0 înainte de încărcarea muzicii. MILITARY ajunge estimat mâine, 23 dec, la lockerul Cargus Dristorului (160,90 lei ramburs); mâine începe și vacanța de iarnă a lui Luca. Extrasul Nexent (21–23 dec) încă nu a apărut în Gmail.",
-      "time": "22 dec, 07:05"
+      "text": "Novakid a răspuns aseară doar că compensațiile pentru lecțiile din 22 dec au fost procesate (8/8 rămase) — fără răspuns la preț (659,22 vs 878,96 lei) și prelungire. Așteptăm răspunsul complet; reînnoirea rămâne 13 ianuarie. Facturi: nimic nou, Nexent 141,39 lei scadent 4 ian, întreținerea 863,07 lei pe 6 ian.",
+      "time": "24 dec, 07:05"
     }
   ],
   "novakid": {
-    "abonament": "8 lecții plătite, prelungit până pe 13 ian 2027",
+    "abonament": "8/8 lecții rămase (cele din 22 dec nedescăzute)",
     "alarme": "Marți 16:45 și 17:45",
-    "program": "Marți 17:00 + 18:00, prof. Rachel, din 22 dec 2026",
-    "reinoire": "Reînnoire automată după 13 ian 2027 (~878,96 lei) — verific preț pe 8 ian, reminder pe 10 ian"
+    "program": "Marți 17:00 + 18:00, prof. Rachel",
+    "reinoire": "Compensații procesate; răspuns la preț/prelungire așteptat. Plată automată 13 ian 2027, 878,96 lei; verificare preț 8 ian"
   },
   "portfolio": {
     "cash_ron": 0.25,
     "positions": [
       {
         "avg": 0.6343,
-        "mkt": 1.339,
-        "pl_pct": 111.1,
+        "mkt": 1.336,
+        "pl_pct": 110.6,
         "qty": 17573,
         "symbol": "SNP",
-        "value": 23530.25
+        "value": 23477.53
       },
       {
         "avg": 79.5205,
-        "mkt": 76.2,
-        "pl_pct": -4.2,
+        "mkt": 76.8,
+        "pl_pct": -3.4,
         "qty": 227,
         "symbol": "COTE",
-        "value": 17297.4
+        "value": 17433.6
       },
       {
         "avg": 0.5991,
-        "mkt": 0.542,
-        "pl_pct": -9.5,
+        "mkt": 0.55,
+        "pl_pct": -8.2,
         "qty": 25519,
         "symbol": "PTR",
-        "value": 13831.3
+        "value": 14035.45
       },
       {
         "avg": 1.4162,
-        "mkt": 1.722,
-        "pl_pct": 21.6,
+        "mkt": 1.738,
+        "pl_pct": 22.7,
         "qty": 6382,
         "symbol": "ATB",
-        "value": 10989.8
+        "value": 11091.92
       },
       {
         "avg": 37.9916,
-        "mkt": 34.2,
-        "pl_pct": -10.0,
+        "mkt": 35.8,
+        "pl_pct": -5.8,
         "qty": 292,
         "symbol": "SMTL",
-        "value": 9986.4
+        "value": 10453.6
       },
       {
         "avg": 0.4097,
-        "mkt": 0.327,
-        "pl_pct": -20.2,
+        "mkt": 0.33,
+        "pl_pct": -19.4,
         "qty": 28640,
         "symbol": "TRP",
-        "value": 9365.28
+        "value": 9451.2
       }
     ],
     "total_cost_ron": 76350.13,
-    "total_pl_pct": 11.3,
-    "total_pl_ron": 8650.55,
-    "total_value_ron": 85000.68
+    "total_pl_pct": 12.6,
+    "total_pl_ron": 9593.41,
+    "total_value_ron": 85943.54
   },
   "today_extra": [
     {
-      "date": "2026-12-22",
-      "icon": "📈",
-      "time": "13:00",
-      "title": "Ultima zi subscriere Fidelis (până la 13:00)"
-    },
-    {
-      "date": "2026-12-22",
-      "icon": "🇬🇧",
-      "time": "17:00",
-      "title": "Prima lecție Novakid Luca (Rachel) + 18:00"
-    },
-    {
-      "date": "2026-12-22",
-      "icon": "🎧",
+      "date": "2026-12-24",
+      "icon": "🎅",
       "time": "",
-      "title": "Livrare așteptată: 2× FiiO ECHO (768 lei ramburs)"
+      "title": "Ajunul Crăciunului — ploaie toată ziua, 6–8°C"
     },
     {
-      "date": "2026-12-23",
-      "icon": "📦",
+      "date": "2026-12-24",
+      "icon": "📺",
       "time": "",
-      "title": "Livrare MILITARY la locker Cargus Dristorului (160,90 lei ramburs)"
+      "title": "Ridicare televizor Hisense 50E7S, Media Galaxy București Mall Vitan, până la 18:00"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
+      "icon": "🎤",
+      "time": "21:00",
+      "title": "Concert Andra, Târgul de Crăciun Piața Constituției (gratuit)"
+    },
+    {
+      "date": "2026-12-25",
       "icon": "🎄",
       "time": "",
-      "title": "Începe vacanța de iarnă a lui Luca"
+      "title": "Crăciunul — ploaie slabă, 5–7°C"
     }
   ],
-  "updated_at": "2026-12-22T07:05:00+02:00"
+  "updated_at": "2026-12-24T07:05:00+02:00"
 }

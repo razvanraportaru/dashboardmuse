@@ -31,34 +31,34 @@
       "tone": "ok"
     }
   ],
-  "family_message": "Ajun fericit! 🎄 Luca e în vacanță, plouă afară, în casă e cald. Pregătim Crăciunul împreună, fără grabă. 🤖🎅",
+  "family_message": "Crăciun fericit, familia Raportaru! 🎄 Afară plouă, în casă e cald și miroase a sărbătoare. Zi de stat împreună, fără grabă. 🤖🎅",
   "focus": {
-    "text": "Rezervarea Altex ATR000066551105 (Hisense 50E7S, 1.499,90 lei, Media Galaxy București Mall Vitan) e valabilă azi până la închiderea mallului, la 18:00; confirmarea magazinului nu sosise pe email dimineața. Afară plouă toată ziua (6–8°C, ~19 mm) — drumul mai bine dimineață, cu umbrelă. Coletul MILITARY e deja ridicat din locker, urmărire închisă.",
-    "title": "Prioritatea zilei: Ajunul Crăciunului — televizorul rezervat se ridică azi până la 18:00"
+    "text": "Afară plouă toată ziua în București (5–8°C, ~12 mm), mâine se mai liniștește (înnorat, 4–8°C). Luca e în vacanță, fără școală, înot sau Novakid azi — doar timp împreună. Diseară, pe la 19:00, vedem cum a primit Nicoleta cadoul făcut de Luca pentru ea. 🎄",
+    "title": "Prioritatea zilei: Crăciunul — zi liniștită acasă, cu familia"
   },
   "fxbnr": {
-    "CHF": 5.7837,
-    "EUR": 5.3493,
-    "GBP": 6.3903,
-    "USD": 5.0073,
-    "date": "2026-12-23"
+    "CHF": 5.7855,
+    "EUR": 5.349,
+    "GBP": 6.3934,
+    "USD": 5.0061,
+    "date": "2026-12-25"
   },
   "muse_notes": [
     {
-      "text": "Ajunul Crăciunului 🎅 Ploaie toată ziua în București, 6–8°C (până la ~19 mm), mâine ploaie slabă, 5–7°C. Luca e în vacanță; diseară la 21:00 concert Andra la Târgul de Crăciun din Piața Constituției, dacă vremea vă lasă.",
-      "time": "24 dec, 07:05"
+      "text": "Crăciun fericit! 🎄 Ploaie toată ziua în București, 5–8°C (~12 mm), mâine înnorat, 4–8°C, ploaie slabă seara. Luca e în vacanță; azi și mâine sunt zile libere, fără program fix.",
+      "time": "25 dec, 07:02"
     },
     {
-      "text": "De ridicat azi până la 18:00: televizorul Hisense 50E7S rezervat la Altex (1.499,90 lei, Media Galaxy București Mall Vitan); confirmarea magazinului nu sosise pe email dimineața. Coletul MILITARY a fost ridicat din locker — gata, fără griji de termen.",
-      "time": "24 dec, 07:05"
+      "text": "Portofoliu TradeVille neschimbat de ieri (bursă închisă de Crăciun): 85.943,55 lei, profit 9.593,42 lei (12,6%). SNP rămâne vedeta (+110,6%), TRP cel mai slab (−19,4%). Curs BNR 25 dec: EUR 5,3490, USD 5,0061.",
+      "time": "25 dec, 07:02"
     },
     {
-      "text": "Portofoliu TradeVille: 85.943,54 lei, profit 9.593,41 lei (12,6%), +284,28 lei față de ieri. SNP +0,8% (+176 lei) și COTE +0,8% (+136 lei) au tras în sus; SMTL −0,3%, ATB −0,1%. Curs BNR 23 dec: EUR 5,3493, USD 5,0073.",
-      "time": "24 dec, 07:05"
+      "text": "Coletele AliExpress călătoresc împreună: coletul combinat AP00100400598889 era pregătit de expediere aseară, șnururile verde și portocaliu sunt expediate, husele transparente FiiO la fel — încă fără dată estimată de livrare. Rezervarea TV de la Altex a expirat ieri la 18:00; cumpărarea rămâne neconfirmată.",
+      "time": "25 dec, 07:02"
     },
     {
-      "text": "Novakid a răspuns aseară doar că compensațiile pentru lecțiile din 22 dec au fost procesate (8/8 rămase) — fără răspuns la preț (659,22 vs 878,96 lei) și prelungire. Așteptăm răspunsul complet; reînnoirea rămâne 13 ianuarie. Facturi: nimic nou, Nexent 141,39 lei scadent 4 ian, întreținerea 863,07 lei pe 6 ian.",
-      "time": "24 dec, 07:05"
+      "text": "Nimic nou la facturi: Nexent 141,39 lei scadent 4 ianuarie, întreținerea 863,07 lei pe 6 ianuarie, Hidroelectrica pe credit. Novakid: răspunsul complet la preț și prelungire încă așteptat; reînnoirea rămâne 13 ianuarie. Podium 4.6.7 pentru ECHO e ales, pachetul cu teme livrat — instalarea rămâne de confirmat.",
+      "time": "25 dec, 07:02"
     }
   ],
   "novakid": {
@@ -121,34 +121,28 @@
     ],
     "total_cost_ron": 76350.13,
     "total_pl_pct": 12.6,
-    "total_pl_ron": 9593.41,
-    "total_value_ron": 85943.54
+    "total_pl_ron": 9593.42,
+    "total_value_ron": 85943.55
   },
   "today_extra": [
-    {
-      "date": "2026-12-24",
-      "icon": "🎅",
-      "time": "",
-      "title": "Ajunul Crăciunului — ploaie toată ziua, 6–8°C"
-    },
-    {
-      "date": "2026-12-24",
-      "icon": "📺",
-      "time": "",
-      "title": "Ridicare televizor Hisense 50E7S, Media Galaxy București Mall Vitan, până la 18:00"
-    },
-    {
-      "date": "2026-12-24",
-      "icon": "🎤",
-      "time": "21:00",
-      "title": "Concert Andra, Târgul de Crăciun Piața Constituției (gratuit)"
-    },
     {
       "date": "2026-12-25",
       "icon": "🎄",
       "time": "",
-      "title": "Crăciunul — ploaie slabă, 5–7°C"
+      "title": "Crăciunul — ploaie toată ziua, 5–8°C, zi acasă cu familia"
+    },
+    {
+      "date": "2026-12-25",
+      "icon": "🎁",
+      "time": "19:00",
+      "title": "Cum a primit Nicoleta cadoul de Crăciun făcut de Luca"
+    },
+    {
+      "date": "2026-12-26",
+      "icon": "🎅",
+      "time": "",
+      "title": "A doua zi de Crăciun — înnorat, 4–8°C"
     }
   ],
-  "updated_at": "2026-12-24T07:05:00+02:00"
+  "updated_at": "2026-12-25T07:02:00+02:00"
 }

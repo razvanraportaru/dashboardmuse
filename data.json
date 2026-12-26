@@ -31,34 +31,34 @@
       "tone": "ok"
     }
   ],
-  "family_message": "Crăciun fericit, familia Raportaru! 🎄 Afară plouă, în casă e cald și miroase a sărbătoare. Zi de stat împreună, fără grabă. 🤖🎅",
+  "family_message": "A doua zi de Crăciun, familia Raportaru! 🎄 Înnorat și răcoare afară, cald în casă. Zi fără grabă, împreună. 🤖🎅",
   "focus": {
-    "text": "Afară plouă toată ziua în București (5–8°C, ~12 mm), mâine se mai liniștește (înnorat, 4–8°C). Luca e în vacanță, fără școală, înot sau Novakid azi — doar timp împreună. Diseară, pe la 19:00, vedem cum a primit Nicoleta cadoul făcut de Luca pentru ea. 🎄",
-    "title": "Prioritatea zilei: Crăciunul — zi liniștită acasă, cu familia"
+    "text": "Azi e înnorat în București, 4–8°C, cu ploaie slabă abia diseară, după 21:00; mâine dimineață ploaie slabă, 3–5°C. Luca e în vacanță, fără școală, înot sau Novakid. Dacă vreți „Cred în unicorni” mâine la 11:00, azi e ziua bună pentru decizie și bilete. 🎄",
+    "title": "Prioritatea zilei: a doua zi de Crăciun — liniște acasă, decizie pentru mâine"
   },
   "fxbnr": {
     "CHF": 5.7855,
     "EUR": 5.349,
     "GBP": 6.3934,
     "USD": 5.0061,
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "muse_notes": [
     {
-      "text": "Crăciun fericit! 🎄 Ploaie toată ziua în București, 5–8°C (~12 mm), mâine înnorat, 4–8°C, ploaie slabă seara. Luca e în vacanță; azi și mâine sunt zile libere, fără program fix.",
-      "time": "25 dec, 07:02"
+      "text": "A doua zi de Crăciun, zi liniștită: înnorat, 4–8°C, ploaie slabă diseară după 21:00; mâine dimineață ploaie slabă, 3–5°C. Luca e în vacanță, fără program fix. „Cred în unicorni” e mâine la 11:00 — decizia, dacă mergeți, e azi. 🦄",
+      "time": "26 dec, 07:03"
     },
     {
-      "text": "Portofoliu TradeVille neschimbat de ieri (bursă închisă de Crăciun): 85.943,55 lei, profit 9.593,42 lei (12,6%). SNP rămâne vedeta (+110,6%), TRP cel mai slab (−19,4%). Curs BNR 25 dec: EUR 5,3490, USD 5,0061.",
-      "time": "25 dec, 07:02"
+      "text": "Portofoliu TradeVille neschimbat de sărbători: 85.943,55 lei, profit 9.593,42 lei (12,6%). SNP rămâne vedeta (+110,6%), TRP cel mai slab (−19,4%). Curs BNR neschimbat: EUR 5,3490, USD 5,0061.",
+      "time": "26 dec, 07:03"
     },
     {
-      "text": "Coletele AliExpress călătoresc împreună: coletul combinat AP00100400598889 era pregătit de expediere aseară, șnururile verde și portocaliu sunt expediate, husele transparente FiiO la fel — încă fără dată estimată de livrare. Rezervarea TV de la Altex a expirat ieri la 18:00; cumpărarea rămâne neconfirmată.",
-      "time": "25 dec, 07:02"
+      "text": "Coletul AliExpress combinat (huse FiiO + șnururi verde și portocaliu) e în tranzit spre România, fără dată estimată. MyHeritage: 2 potriviri noi pentru Dumitra Lixandru, de revizuit după sărbători. 🧬",
+      "time": "26 dec, 07:03"
     },
     {
-      "text": "Nimic nou la facturi: Nexent 141,39 lei scadent 4 ianuarie, întreținerea 863,07 lei pe 6 ianuarie, Hidroelectrica pe credit. Novakid: răspunsul complet la preț și prelungire încă așteptat; reînnoirea rămâne 13 ianuarie. Podium 4.6.7 pentru ECHO e ales, pachetul cu teme livrat — instalarea rămâne de confirmat.",
-      "time": "25 dec, 07:02"
+      "text": "Nimic nou la facturi: Nexent 141,39 lei scadent 4 ianuarie, întreținerea 863,07 lei pe 6 ianuarie, Hidroelectrica pe credit. Tarif Hidroelectrica: decizie până pe 31 decembrie; Novakid: răspunsul complet încă așteptat.",
+      "time": "26 dec, 07:03"
     }
   ],
   "novakid": {
@@ -126,23 +126,23 @@
   },
   "today_extra": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "icon": "🎄",
       "time": "",
-      "title": "Crăciunul — ploaie toată ziua, 5–8°C, zi acasă cu familia"
+      "title": "A doua zi de Crăciun — înnorat, 4–8°C, ploaie slabă diseară"
     },
     {
-      "date": "2026-12-25",
-      "icon": "🎁",
-      "time": "19:00",
-      "title": "Cum a primit Nicoleta cadoul de Crăciun făcut de Luca"
+      "date": "2026-12-27",
+      "icon": "🦄",
+      "time": "11:00",
+      "title": "Cred în unicorni — propunere în așteptare, decizia azi dacă mergeți mâine"
     },
     {
-      "date": "2026-12-26",
-      "icon": "🎅",
+      "date": "2026-12-27",
+      "icon": "🌧️",
       "time": "",
-      "title": "A doua zi de Crăciun — înnorat, 4–8°C"
+      "title": "Mâine: ploaie slabă dimineața, 3–5°C"
     }
   ],
-  "updated_at": "2026-12-25T07:02:00+02:00"
+  "updated_at": "2026-12-26T07:03:31+02:00"
 }
